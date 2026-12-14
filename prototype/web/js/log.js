@@ -18,7 +18,8 @@ export class Logger {
     const blob = new Blob([JSON.stringify(this.data)], { type: 'application/json' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = `session_${this.id}.json`;
+    const tester = (this.data.meta.tester || '').replace(/[^\w-]/g, '');   // 파일 이름에 테스터 번호 (받는 쪽 정리용)
+    a.download = `session_${tester ? tester + '_' : ''}${this.id}.json`;
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   }
