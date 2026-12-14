@@ -1,94 +1,123 @@
-# 🎮 The Unwaking Dream
+# The Unwaking Dream
 
-> **The Backrooms**에서 영감을 받은, '꿈'이라는 요소를 접목시킨 1인칭 심리 공포 방탈출 게임
-
-[![Engine](https://img.shields.io/badge/Engine-Unreal%20Engine%205-313131?logo=unrealengine)](https://www.unrealengine.com/)
-[![Genre](https://img.shields.io/badge/Genre-1인칭%20심리%20공포-8B0000)](#)
-[![Team](https://img.shields.io/badge/Team-Gamjatang-orange)](#)
+The Backrooms에서 영감을 받아 만든 1인칭 심리 공포 탈출 게임입니다.
+깨어나지 않는 꿈속에 갇힌 플레이어가 낯선 공간을 돌아다니며 쪽지로 단서를 모으고, 열쇠를 찾아 탈출하는 이야기예요.
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=BLQDvuzieEo">
-    <img src="https://img.youtube.com/vi/BLQDvuzieEo/maxresdefault.jpg" alt="The Unwaking Dream Trailer" width="720">
+    <img src="https://img.youtube.com/vi/BLQDvuzieEo/maxresdefault.jpg" alt="The Unwaking Dream 트레일러" width="720">
   </a>
   <br>
-  ▶️ <b><a href="https://www.youtube.com/watch?v=BLQDvuzieEo">공식 트레일러 보기</a></b>
+  <a href="https://www.youtube.com/watch?v=BLQDvuzieEo">트레일러 보기 (YouTube)</a>
 </p>
 
----
-
-## 📖 Summary
-
-한 순간에 미지의 공간 속에 갇힌 플레이어는 괴상한 공간을 돌아다니며 단서를 찾고, 악몽을 꾸게 된 원인을 알아가면서 열쇠를 찾아 탈출하는 것이 목표입니다.
-
-타 공포 게임처럼 기본적인 시스템을 가져가되, 카메라에 **VHS 노이즈 셰이더**와 **볼록렌즈 효과**를 적용하여 플레이어의 시야를 보다 현실적으로 만들고 몰입감을 극대화했습니다.
-
-## 🎲 게임 컨셉
-
-- **개발 환경**: Unreal Engine 5
-- **장르**: 1인칭 심리 공포 게임 (First-Person Psychological Horror)
-- **컨셉**: *The Backrooms*, *The Classroom* 등 **Liminal Space** 콘셉트를 기반으로, 현실과 비현실이 뒤섞인 몽환적인 공간에서 탈출을 시도하는 플레이어의 심리를 극대화
-
-**VHS 노이즈 셰이더**와 **블룸 렌즈 효과**를 활용해 현실감 있는 몰입도를 제공하며, 다음과 같은 인터랙션 요소를 포함합니다.
-
-| 분류 | 내용 |
+| | |
 |---|---|
-| 환경 상호작용 | 문 개폐, 버튼 조작, 배터리 관리, 숨기 시스템 |
-| 물리 엔진 활용 | 오브젝트 잡기, 스태미나 시스템, 환경과의 인터랙션 |
-| AI 및 애니메이션 | 몬스터 AI 및 애니메이션, 플레이어 행동에 따른 반응 시스템 |
-| 사운드/환경 효과 | 플랫폼 소재(Material)에 따라 변화하는 사운드, 빛의 움직임에 따른 환경 변화 |
+| 기간 | 2024.10.30 ~ 2024.12.13 (약 6주) |
+| 팀 | Team Gamjatang, 3명 |
+| 엔진 | Unreal Engine 5.5, Blueprint |
+| 장르 | 1인칭 심리 공포, 탈출 |
 
-## 🛠️ 사용 기술 및 라이브러리
+<br>
 
-- Unreal Engine 5 (Nanite & Lumen)
-- Blueprint Scripting
-- Animation Blueprint
-- Metahuman
-- Adobe Photoshop
+## ✋ Part
 
-## 🎲 주요 개발 내용
+* 레벨 디자인 및 게임 컨셉 아트 기획
+* AI 및 인터랙션 시스템 프로그래밍
+* Design and Animation
 
-**① 비주얼 및 환경 디자인**
-- Liminal Space 콘셉트를 반영한 초현실적인 공간 디자인
-- Nanite & Lumen 기술을 활용한 고품질 조명 및 쉐이더 효과 적용
-- VHS 스타일의 포스트 프로세싱(Post-Processing) 효과 적용
+세부적으로는 몬스터 AI, 쪽지·문 상호작용, UI, 레벨 디자인, 사운드 디자인 기획을 맡았고 각각 아래에 정리했습니다.
 
-**② 게임 메커니즘 및 인터랙션**
-- 현실적인 문 개폐 시스템, 버튼 및 오브젝트 상호작용 구현
-- 플레이어가 숨을 수 있는 은신 시스템 및 스태미나 시스템 추가
-- 플랫폼의 소재(Material)에 따라 사운드가 변화하는 환경 설계
+<br>
 
-**③ AI 및 몬스터 시스템**
-- AI Behavior Tree를 활용한 몬스터 행동 패턴 제작
-- 몬스터가 플레이어의 소리를 감지하고 추적하는 AI 시스템 구현
-- 애니메이션 및 사운드 디자인을 통한 긴장감 극대화
+## 1. 몬스터 AI
 
-**④ 팀 협업 및 기여도**
-- 레벨 디자인 및 게임 컨셉 아트 기획
-- AI 및 인터랙션 시스템 프로그래밍
+몬스터는 평소에는 맵을 배회하다가 플레이어를 감지하면 쫓아오고, 가까워지면 공격합니다.
+행동을 Behavior Tree의 Task 세 개로 나눠서, 상태가 바뀔 때마다 어떤 행동을 할지 한눈에 보이도록 구성했어요.
 
-## 🧩 구현한 주요 블루프린트
+- 배회 → 추적 → 공격 흐름을 `BTTask_RoamAround`, `BTTask_ChasePlayer`, `BTTask_AttackPlayer`로 분리
+- 플레이어가 내는 소리를 감지해서 추적을 시작하도록 설계
+- 몬스터 애니메이션을 Animation Blueprint로 구성하고, 이동 속도에 맞춰 걷기·공격 동작이 자연스럽게 이어지도록 Blend Space 적용
+- 몬스터 발소리를 애니메이션 타이밍에 맞춰 재생해서, 보이지 않아도 가까워지는 게 느껴지게 함
 
-`BP_MainMenuWidget` · `BP_NextLevel` · `BP_Notes` · `BP_Menu` · `BP_Dot` · `BP_Doors` · `BP_LockDoorsAndKey` · `BP_FlashLight` · `BP_BatteryPickup` · `BP_Player_RunAndStamina` · `BP_Player_Carry` · `BP_player_Crouch` · `BTT_AI` · `BT_Task_RandomArround` · `BP_AI_ScanAndChase` · `BP_AI_AttackPlayer` · `Monster_Animation` · `BP_EndingCredits` · `VHS` · `3DSound`
+<!-- 캡처 추가 예정: docs/images/ai_behavior_tree.png -->
 
-## 👥 팀 구성
+관련 에셋: `Content/AI/` (BP_AI, AI_Controller, BT_AI+, BBD_AI, ABP_AI, BS_Attack, BS_MonsterFoot)
 
-**Team Gamjatang** — 총 3명
+<br>
 
-| 담당 | 내용 |
-|---|---|
-| Design & Animation | 레벨 디자인, 게임 컨셉 아트 기획, 애니메이션 |
-| AI & Interaction | AI 및 인터랙션 시스템 프로그래밍 |
+## 2. 쪽지·문 상호작용
 
-## 🗓️ 진행 기간
+탈출 게임이라 "단서를 읽고 → 열쇠를 찾고 → 문을 연다"는 흐름이 게임의 뼈대예요. 이 흐름에 들어가는 오브젝트를 만들었습니다.
 
-2024.10.30 ~ 2024.12.13
+- 쪽지: 줍는 순간 화면에 내용이 뜨고, 쪽지마다 다른 이야기 조각을 보여줌 (12종)
+- 잠긴 문·서랍: 맞는 열쇠를 가지고 있을 때만 열리도록 열쇠와 문을 짝지어 관리
+- 숨기: 몬스터를 피해 숨을 수 있는 공간과 점프 스케어 연출
+- 상호작용 대상이 늘어나도 같은 방식으로 다룰 수 있게 Blueprint Interface로 공통 처리
 
-## 🤔 Learned
+<!-- 캡처 추가 예정: docs/images/note_pickup.png, docs/images/lock_door.png -->
 
-- 리미널 스페이스의 공포감을 효과적으로 구현하기 위한 VHS 활용 방법 습득
-- AI Behavior Tree, 스태미나 시스템 등 핵심 기능 구현 방법 학습
-- 최적화와 AI 행동 로직에서 겪은 도전을 테스트와 조정을 통해 해결
+관련 에셋: `Content/Notes/`, `Content/lockdoor/`, `Content/Drawer/`
 
-## 🔗 Link
+<br>
 
-- 📺 [Trailer (YouTube)](https://www.youtube.com/watch?v=BLQDvuzieEo)
+## 3. UI
+
+공포 게임이라 UI가 몰입을 깨지 않는 게 가장 중요했어요. 그래서 화면에 띄우는 정보는 최소로 줄이고, 영상과 음악으로 분위기를 이어가는 쪽으로 만들었습니다.
+
+- 메인 메뉴, 조작키 안내, 로딩 화면, 엔딩 크레딧
+- 메뉴와 로딩 화면 배경에 영상을 재생해서 게임 분위기를 미리 보여줌
+- 레벨이 바뀔 때 페이드 인·아웃으로 꿈에서 깨는 듯한 전환 연출
+
+관련 에셋: `Content/Main/`, `Content/Ending/`, `Content/NextLevel/`
+
+<br>
+
+## 4. 레벨 디자인
+
+어디서 본 것 같은데 어딘가 어긋난 공간, 즉 리미널 스페이스를 목표로 레벨을 짰어요.
+아이 방, 놀이터처럼 익숙한 공간을 낯설게 배치해서 불편한 느낌이 들도록 했습니다.
+
+- 게임 컨셉 아트를 기획하고, 이를 바탕으로 공간 분위기와 색감 방향 결정
+- 오프닝 → 1레벨 → 2레벨 → 엔딩으로 이어지는 레벨 흐름 설계
+- 쪽지와 열쇠를 어디에 둘지 정해서 플레이어의 이동 동선을 유도
+- 카메라에 VHS 노이즈와 렌즈 효과를 넣어 오래된 녹화 영상을 보는 듯한 화면 연출
+
+관련 에셋: `Content/*.umap`, `Content/VHS/`
+
+<br>
+
+## 5. 사운드 디자인 기획
+
+화면보다 소리로 긴장감을 만드는 데 신경을 많이 썼어요.
+
+- 바닥 재질에 따라 플레이어 발소리가 달라지도록 기획
+- 몬스터 발소리와 공격음으로 거리감 전달
+- 문 여닫는 소리, 열쇠 줍는 소리, TV 소음 같은 환경음 배치
+- 메뉴, 로딩, 엔딩 장면마다 다른 배경음악 사용
+
+관련 에셋: `Content/BackgroundMusic/`, `Content/Sound/`, `Content/TV/`
+
+<br>
+
+## 배운 점
+
+- 리미널 스페이스의 공포감은 몬스터보다 공간 연출과 소리에서 더 크게 나온다는 걸 알게 됐어요. VHS 효과를 어떻게 써야 분위기가 사는지도 이때 익혔습니다.
+- Behavior Tree로 AI 행동을 Task 단위로 나누니, 행동을 추가하거나 고칠 때 다른 부분을 덜 건드리게 돼서 수정이 쉬웠어요.
+- AI 행동 로직과 최적화에서 막힌 부분은 테스트하고 값을 조정하는 과정을 반복하면서 풀었습니다.
+- 상호작용 오브젝트가 늘어나면서 공통 Interface의 필요성을 체감했습니다.
+
+<br>
+
+## 프로젝트 상태
+
+2024년 개발 당시 원본 폴더를 잃어버려서, GitHub에 남아 있던 파일로 프로젝트 구조를 다시 정리했습니다(2026.11).
+직접 만든 블루프린트, 위젯, 맵 파일은 남아 있지만 외부 마켓에서 받은 일부 소품·재질 에셋이 빠져 있어서 맵이 완전한 모습으로 열리지는 않아요.
+실제 플레이 화면은 위 트레일러에서 확인할 수 있습니다.
+
+열어보려면 Git LFS와 Unreal Engine 5.5가 필요해요.
+
+```
+git lfs install
+git clone https://github.com/hyeonn31/Gamjatang.git
+```
