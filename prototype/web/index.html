@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Unwaking Dream — 웹 프로토타입</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="screen"></canvas>
+  <div id="prompt"></div>
+  <div id="msg"></div>
+  <div id="hint"></div>
+  <div id="goal-tip">Esc: 목표·조작 보기</div>
+  <div id="gauge" class="hidden"><div id="gauge-bar"><div id="gauge-fill"></div></div><span id="gauge-num"></span></div>
+  <div id="note" class="hidden"><div class="paper"><p id="note-text"></p><small>[E] 닫기</small></div></div>
+  <canvas id="map" class="hidden"></canvas>
+  <pre id="debug" class="hidden"></pre>
+
+  <div id="title" class="overlay">
+    <div class="box">
+      <h1>The Unwaking Dream</h1>
+      <p class="sub">웹 프로토타입 ① · 약 5분 · 헤드폰 권장</p>
+      <p>꿈속에서 열쇠 세 개를 찾아 깨어나세요.</p>
+      <table class="keys">
+        <tr><td>W A S D · 마우스</td><td>이동 · 둘러보기</td></tr>
+        <tr><td>Shift</td><td>달리기</td></tr>
+        <tr><td>C (누르고 있기)</td><td>웅크리기</td></tr>
+        <tr><td>Q 또는 마우스 오른쪽 (누르고 있기)</td><td>눈 감기</td></tr>
+        <tr><td>F</td><td>손전등</td></tr>
+        <tr><td>E</td><td>줍기 · 읽기 · 문 · 숨기</td></tr>
+        <tr><td>Esc</td><td>일시정지</td></tr>
+      </table>
+      <p class="sub">플레이 기록(위치, 행동, 시간)이 이 브라우저에 저장되고, 끝난 뒤 파일로 내려받을 수 있습니다. 이름 등 개인 정보는 기록하지 않습니다.</p>
+      <label>테스터 번호 (선택) <input id="tester" maxlength="20" placeholder="예: T01"></label>
+      <button id="start">시작</button>
+    </div>
+  </div>
+
+  <div id="pause" class="overlay hidden">
+    <div class="box">
+      <h2>일시정지</h2>
+      <p id="objective" class="goal"></p>
+      <table class="keys">
+        <tr><td>W A S D · 마우스 (또는 끌기 · 방향키)</td><td>이동 · 둘러보기</td></tr>
+        <tr><td>Shift / C</td><td>달리기 / 웅크리기</td></tr>
+        <tr><td>Q (누르고 있기)</td><td>눈 감기: 주황 쪽지·열쇠, 파랑 숨은 길·숨을 곳, 빨강 그것</td></tr>
+        <tr><td>F / E</td><td>손전등 / 줍기·읽기·문·숨기</td></tr>
+      </table>
+      <button id="resume">계속하기</button>
+      <button id="quit" class="ghost">그만하고 설문으로</button>
+    </div>
+  </div>
+
+  <div id="end" class="overlay hidden">
+    <div class="box">
+      <h2 id="end-title"></h2>
+      <p id="end-stats" class="sub"></p>
+      <p>아래 질문에 답해 주세요. (1 전혀 아니다 ~ 5 매우 그렇다)</p>
+      <div class="q" data-key="tension"><span>플레이하는 동안 긴장됐다</span></div>
+      <div class="q" data-key="unfair"><span>억울하게 당했다고 느꼈다</span></div>
+      <div class="q" data-key="rules"><span>게임의 규칙을 이해했다</span></div>
+      <div class="q" data-key="late_tension"><span>후반이 초반보다 더 긴장됐다</span></div>
+      <div class="q" data-key="why_detected"><span>들켰을 때 왜 들켰는지 알 수 있었다</span></div>
+      <textarea id="comment" placeholder="자유 의견 (선택)"></textarea>
+      <button id="save">결과 저장 (파일 내려받기)</button>
+      <p id="saved" class="sub"></p>
+      <button id="again" class="ghost">다시 하기</button>
+    </div>
+  </div>
+</div>
+<script>
+  for (const q of document.querySelectorAll('.q')) {
+    for (let i = 1; i <= 5; i++) q.insertAdjacentHTML('beforeend', `<label><input type="radio" name="${q.dataset.key}" value="${i}">${i}</label>`);
+  }
+</script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
