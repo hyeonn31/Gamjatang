@@ -1,0 +1,7 @@
+﻿RevealType,Color,Afterimage,ThroughWall
+Note,Warm,true,true
+Key,Warm,true,true
+HiddenPath,Cool,true,true
+HideSpot,Cool,true,true
+Monster,Red,false,true
+NextObjective,White,true,true

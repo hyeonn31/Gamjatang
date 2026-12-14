@@ -1,0 +1,2 @@
+﻿MonsterID,PatrolSpeed,InvestigateSpeed,ChaseSpeed,SearchSpeed,AttackRange,AttackAngle,WindupSec,RecoverSec,ChaseExitAlert,ChaseMaxSec,DoorOpenSec,PreferMinDist,PreferMaxDist,PreferWeight,RestMinDist,RestSec,WaitMinSec,WaitMaxSec,SearchRadius,MaxHideSpots,CheckSec,LookAroundSec
+MON_DEFAULT,1.6,1.4,4.8,2.2,1.8,60,0.6,2.5,70,90,1.0,12,30,3,25,60,2,4,8,2,2,3

@@ -1,0 +1,2 @@
+﻿MonsterID,FOV,SightRange,SightRate,DreamRadius,DreamRate,ProximityRange,DecayDelay,DecayRate
+MON_DEFAULT,90,10,60,6,15,1.5,3,10

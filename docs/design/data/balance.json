@@ -1,0 +1,476 @@
+{
+  "version": "2026-12-14",
+  "config": {
+    "lucidity": {
+      "max": 100,
+      "start": 60,
+      "restart": 40,
+      "floor": 10,
+      "hysteresis": 3,
+      "hit_invincible_sec": 2.0
+    },
+    "stamina": {
+      "max_sec": 10,
+      "refill_sec": 12,
+      "relock_pct": 0.3
+    },
+    "flashlight": {
+      "battery_max_sec": 120,
+      "battery_pickup_sec": 60
+    },
+    "detection": {
+      "noise_base": 25,
+      "suspect_alert": 30,
+      "detect_alert": 100,
+      "max_range_mul": 1.5
+    },
+    "look_within": {
+      "min_above_floor": 5,
+      "close_sec": 0.5,
+      "open_sec": 0.3,
+      "forced_open_cooldown": 2.0,
+      "afterimage_sec": 5.0,
+      "proximity_warn_radius": 6
+    },
+    "hide": {
+      "found_after_sec": 15,
+      "warn_after_sec": 10,
+      "reenter_carry_sec": 5,
+      "found_eject_delay": 1.0
+    },
+    "restart": {
+      "hit_fx_sec": 1.0,
+      "rewind_sec": 2.5,
+      "wake_sec": 1.5,
+      "protect_sec": 3.0,
+      "max_shift_zones": 2,
+      "min_battery_pct": 0.25
+    },
+    "instability": {
+      "flicker_interval_min": 30,
+      "flicker_interval_max": 45,
+      "flicker_warn_sec": 0.3,
+      "flicker_off_sec": 1.5,
+      "shift_wait_max_sec": 60
+    },
+    "final_chase": {
+      "intro_sec": 2.0,
+      "spawn_behind": 20,
+      "route_length": 90,
+      "route_doors": 1
+    }
+  },
+  "tables": {
+    "exposure": {
+      "HIDDEN": {
+        "ExposureID": "HIDDEN",
+        "Exposure": 0,
+        "SightRangeMul": 0
+      },
+      "DARK": {
+        "ExposureID": "DARK",
+        "Exposure": 0.4,
+        "SightRangeMul": 1.0
+      },
+      "LIT": {
+        "ExposureID": "LIT",
+        "Exposure": 0.8,
+        "SightRangeMul": 1.3
+      },
+      "FLASHLIGHT": {
+        "ExposureID": "FLASHLIGHT",
+        "Exposure": 1.0,
+        "SightRangeMul": 1.6
+      }
+    },
+    "fail_assist": [
+      {
+        "ConsecutiveFails": 0,
+        "RestartLucidity": 40,
+        "MonsterRestSec": 60,
+        "DisableShift": false
+      },
+      {
+        "ConsecutiveFails": 3,
+        "RestartLucidity": 55,
+        "MonsterRestSec": 90,
+        "DisableShift": false
+      },
+      {
+        "ConsecutiveFails": 5,
+        "RestartLucidity": 55,
+        "MonsterRestSec": 90,
+        "DisableShift": true
+      }
+    ],
+    "hide_spot_type": {
+      "HIDE_CABINET": {
+        "HideTypeID": "HIDE_CABINET",
+        "EnterSec": 0.8,
+        "ExitSec": 0.6,
+        "NoiseID": "SND_CABINET",
+        "ViewYaw": 30,
+        "Prototype": true
+      },
+      "HIDE_UNDERBED": {
+        "HideTypeID": "HIDE_UNDERBED",
+        "EnterSec": 1.2,
+        "ExitSec": 1.0,
+        "NoiseID": "SND_UNDERBED",
+        "ViewYaw": 60,
+        "Prototype": false
+      }
+    },
+    "instability_stage": {
+      "INST_0": {
+        "StageID": "INST_0",
+        "KeysRequired": 0,
+        "NoiseRangeMul": 1.0,
+        "ShiftZonesOnEnter": 0,
+        "Flicker": false,
+        "BatteryDrainMul": 1.0,
+        "StaminaRegenMul": 1.0,
+        "SignalFx": ""
+      },
+      "INST_1": {
+        "StageID": "INST_1",
+        "KeysRequired": 1,
+        "NoiseRangeMul": 1.25,
+        "ShiftZonesOnEnter": 0,
+        "Flicker": false,
+        "BatteryDrainMul": 1.0,
+        "StaminaRegenMul": 1.0,
+        "SignalFx": "FX_Echo"
+      },
+      "INST_2": {
+        "StageID": "INST_2",
+        "KeysRequired": 2,
+        "NoiseRangeMul": 1.25,
+        "ShiftZonesOnEnter": 1,
+        "Flicker": true,
+        "BatteryDrainMul": 1.0,
+        "StaminaRegenMul": 1.0,
+        "SignalFx": "FX_WallRumble"
+      },
+      "INST_3": {
+        "StageID": "INST_3",
+        "KeysRequired": 3,
+        "NoiseRangeMul": 1.25,
+        "ShiftZonesOnEnter": 0,
+        "Flicker": true,
+        "BatteryDrainMul": 1.5,
+        "StaminaRegenMul": 0.7,
+        "SignalFx": "FX_RedLight"
+      }
+    },
+    "look_within_stage": [
+      {
+        "Stage": 1,
+        "StartSec": 0,
+        "Radius": 10,
+        "RevealTypes": [
+          "Monster",
+          "Note",
+          "Key"
+        ]
+      },
+      {
+        "Stage": 2,
+        "StartSec": 2,
+        "Radius": 20,
+        "RevealTypes": [
+          "Monster",
+          "Note",
+          "Key",
+          "HiddenPath",
+          "HideSpot"
+        ]
+      }
+    ],
+    "lucidity_band": {
+      "CONSUMED": {
+        "BandID": "CONSUMED",
+        "Min": 1,
+        "Max": 29,
+        "EyesCostMul": 1.0,
+        "DetectRangeMul": 1.25,
+        "PostFX": "PFX_Consumed"
+      },
+      "HAZY": {
+        "BandID": "HAZY",
+        "Min": 30,
+        "Max": 69,
+        "EyesCostMul": 1.0,
+        "DetectRangeMul": 1.0,
+        "PostFX": "PFX_Hazy"
+      },
+      "CLEAR": {
+        "BandID": "CLEAR",
+        "Min": 70,
+        "Max": 100,
+        "EyesCostMul": 0.75,
+        "DetectRangeMul": 1.0,
+        "PostFX": "PFX_Clear"
+      }
+    },
+    "lucidity_event": {
+      "GAIN_NOTE": {
+        "EventID": "GAIN_NOTE",
+        "Type": "Gain",
+        "Amount": 15,
+        "PerSecond": false,
+        "IgnoreFloor": false,
+        "OncePerSource": true,
+        "ResetStall": true
+      },
+      "GAIN_KEY": {
+        "EventID": "GAIN_KEY",
+        "Type": "Gain",
+        "Amount": 10,
+        "PerSecond": false,
+        "IgnoreFloor": false,
+        "OncePerSource": true,
+        "ResetStall": true
+      },
+      "GAIN_DOOR": {
+        "EventID": "GAIN_DOOR",
+        "Type": "Gain",
+        "Amount": 10,
+        "PerSecond": false,
+        "IgnoreFloor": false,
+        "OncePerSource": true,
+        "ResetStall": true
+      },
+      "DRAIN_IDLE": {
+        "EventID": "DRAIN_IDLE",
+        "Type": "Drain",
+        "Amount": 0.1,
+        "PerSecond": true,
+        "IgnoreFloor": false,
+        "OncePerSource": false,
+        "ResetStall": false
+      },
+      "DRAIN_HIDE": {
+        "EventID": "DRAIN_HIDE",
+        "Type": "Drain",
+        "Amount": 0.4,
+        "PerSecond": true,
+        "IgnoreFloor": false,
+        "OncePerSource": false,
+        "ResetStall": false
+      },
+      "DRAIN_EYES_ENTRY": {
+        "EventID": "DRAIN_EYES_ENTRY",
+        "Type": "Drain",
+        "Amount": 3,
+        "PerSecond": false,
+        "IgnoreFloor": false,
+        "OncePerSource": false,
+        "ResetStall": false
+      },
+      "DRAIN_EYES": {
+        "EventID": "DRAIN_EYES",
+        "Type": "Drain",
+        "Amount": 2.0,
+        "PerSecond": true,
+        "IgnoreFloor": false,
+        "OncePerSource": false,
+        "ResetStall": false
+      },
+      "HIT_MONSTER": {
+        "EventID": "HIT_MONSTER",
+        "Type": "Drain",
+        "Amount": 35,
+        "PerSecond": false,
+        "IgnoreFloor": true,
+        "OncePerSource": false,
+        "ResetStall": false
+      }
+    },
+    "monster_behavior": {
+      "MON_DEFAULT": {
+        "MonsterID": "MON_DEFAULT",
+        "PatrolSpeed": 1.6,
+        "InvestigateSpeed": 1.4,
+        "ChaseSpeed": 4.8,
+        "SearchSpeed": 2.2,
+        "AttackRange": 1.8,
+        "AttackAngle": 60,
+        "WindupSec": 0.6,
+        "RecoverSec": 2.5,
+        "ChaseExitAlert": 70,
+        "ChaseMaxSec": 90,
+        "DoorOpenSec": 1.0,
+        "PreferMinDist": 12,
+        "PreferMaxDist": 30,
+        "PreferWeight": 3,
+        "RestMinDist": 25,
+        "RestSec": 60,
+        "WaitMinSec": 2,
+        "WaitMaxSec": 4,
+        "SearchRadius": 8,
+        "MaxHideSpots": 2,
+        "CheckSec": 2,
+        "LookAroundSec": 3
+      }
+    },
+    "monster_perception": {
+      "MON_DEFAULT": {
+        "MonsterID": "MON_DEFAULT",
+        "FOV": 90,
+        "SightRange": 10,
+        "SightRate": 60,
+        "DreamRadius": 6,
+        "DreamRate": 15,
+        "ProximityRange": 1.5,
+        "DecayDelay": 3,
+        "DecayRate": 10
+      }
+    },
+    "noise_source": {
+      "SND_EYES_MOVE": {
+        "NoiseID": "SND_EYES_MOVE",
+        "Radius": 1,
+        "Trigger": "PerStep",
+        "Cooldown": 0
+      },
+      "SND_CROUCH": {
+        "NoiseID": "SND_CROUCH",
+        "Radius": 2,
+        "Trigger": "PerStep",
+        "Cooldown": 0
+      },
+      "SND_WALK": {
+        "NoiseID": "SND_WALK",
+        "Radius": 4,
+        "Trigger": "PerStep",
+        "Cooldown": 0
+      },
+      "SND_RUN": {
+        "NoiseID": "SND_RUN",
+        "Radius": 12,
+        "Trigger": "PerStep",
+        "Cooldown": 0
+      },
+      "SND_DOOR": {
+        "NoiseID": "SND_DOOR",
+        "Radius": 8,
+        "Trigger": "Once",
+        "Cooldown": 1.0
+      },
+      "SND_LOCKED": {
+        "NoiseID": "SND_LOCKED",
+        "Radius": 6,
+        "Trigger": "Once",
+        "Cooldown": 1.0
+      },
+      "SND_CABINET": {
+        "NoiseID": "SND_CABINET",
+        "Radius": 5,
+        "Trigger": "Once",
+        "Cooldown": 0
+      },
+      "SND_UNDERBED": {
+        "NoiseID": "SND_UNDERBED",
+        "Radius": 2,
+        "Trigger": "Once",
+        "Cooldown": 0
+      },
+      "SND_PICKUP": {
+        "NoiseID": "SND_PICKUP",
+        "Radius": 2,
+        "Trigger": "Once",
+        "Cooldown": 0
+      }
+    },
+    "player_move": {
+      "MOVE_EYES": {
+        "MoveID": "MOVE_EYES",
+        "Speed": 0.8,
+        "NoiseID": "SND_EYES_MOVE",
+        "StepsPerSec": 1.0,
+        "UsesStamina": false,
+        "CanInteract": false
+      },
+      "MOVE_CROUCH": {
+        "MoveID": "MOVE_CROUCH",
+        "Speed": 1.2,
+        "NoiseID": "SND_CROUCH",
+        "StepsPerSec": 1.5,
+        "UsesStamina": false,
+        "CanInteract": true
+      },
+      "MOVE_WALK": {
+        "MoveID": "MOVE_WALK",
+        "Speed": 2.5,
+        "NoiseID": "SND_WALK",
+        "StepsPerSec": 2.0,
+        "UsesStamina": false,
+        "CanInteract": true
+      },
+      "MOVE_RUN": {
+        "MoveID": "MOVE_RUN",
+        "Speed": 5.5,
+        "NoiseID": "SND_RUN",
+        "StepsPerSec": 2.8,
+        "UsesStamina": true,
+        "CanInteract": true
+      }
+    },
+    "reveal_type": {
+      "Note": {
+        "RevealType": "Note",
+        "Color": "Warm",
+        "Afterimage": true,
+        "ThroughWall": true
+      },
+      "Key": {
+        "RevealType": "Key",
+        "Color": "Warm",
+        "Afterimage": true,
+        "ThroughWall": true
+      },
+      "HiddenPath": {
+        "RevealType": "HiddenPath",
+        "Color": "Cool",
+        "Afterimage": true,
+        "ThroughWall": true
+      },
+      "HideSpot": {
+        "RevealType": "HideSpot",
+        "Color": "Cool",
+        "Afterimage": true,
+        "ThroughWall": true
+      },
+      "Monster": {
+        "RevealType": "Monster",
+        "Color": "Red",
+        "Afterimage": false,
+        "ThroughWall": true
+      },
+      "NextObjective": {
+        "RevealType": "NextObjective",
+        "Color": "White",
+        "Afterimage": true,
+        "ThroughWall": true
+      }
+    },
+    "stall_discount": [
+      {
+        "StallSecMin": 0,
+        "EyesCostMul": 1.0,
+        "HighlightNextClue": false
+      },
+      {
+        "StallSecMin": 90,
+        "EyesCostMul": 0.6,
+        "HighlightNextClue": false
+      },
+      {
+        "StallSecMin": 180,
+        "EyesCostMul": 0.3,
+        "HighlightNextClue": true
+      }
+    ]
+  }
+}

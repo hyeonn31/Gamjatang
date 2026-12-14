@@ -1,0 +1,41 @@
+﻿Group,Key,Value,Unit,Source,Note
+lucidity,max,100,점,03-1,
+lucidity,start,60,점,03-1,
+lucidity,restart,40,점,04 4-1,v1: 50
+lucidity,floor,10,점,03-1,자연 감소·숨기·눈 감기의 하한
+lucidity,hysteresis,3,점,03-1,구간 경계 떨림 방지
+lucidity,hit_invincible_sec,2.0,초,03-1 X4,
+stamina,max_sec,10,초,04 4-2,달릴 수 있는 시간
+stamina,refill_sec,12,초,04 4-2,0에서 최대까지
+stamina,relock_pct,0.3,비율,04 4-2,소진 후 다시 달리려면
+flashlight,battery_max_sec,120,초,04 4-3,가안·미검증 (켜고 있을 수 있는 시간)
+flashlight,battery_pickup_sec,60,초,04 4-3,가안·미검증 (슬라이스에 1개)
+detection,noise_base,25,경계도,03-2,발걸음당
+detection,suspect_alert,30,경계도,03-2,
+detection,detect_alert,100,경계도,03-2,
+detection,max_range_mul,1.5,배율,03-2,자각도 구간 × 불안정도 상한
+look_within,min_above_floor,5,점,03-4,사용 조건
+look_within,close_sec,0.5,초,03-4,
+look_within,open_sec,0.3,초,03-4,
+look_within,forced_open_cooldown,2.0,초,03-4,
+look_within,afterimage_sec,5.0,초,03-4,
+look_within,proximity_warn_radius,6,m,03-4,
+hide,found_after_sec,15,초,03-5,몬스터 수색 시 발견 기준 (한 곳에서만 관리)
+hide,warn_after_sec,10,초,03-5,숨소리 거칠어짐
+hide,reenter_carry_sec,5,초,03-5 X1,
+hide,found_eject_delay,1.0,초,03-5,
+restart,hit_fx_sec,1.0,초,03-6,
+restart,rewind_sec,2.5,초,03-6,
+restart,wake_sec,1.5,초,03-6,
+restart,protect_sec,3.0,초,03-6,감지 없음
+restart,max_shift_zones,2,곳,03-6,
+restart,min_battery_pct,0.25,비율,03-6,
+instability,flicker_interval_min,30,초,03-7,
+instability,flicker_interval_max,45,초,03-7,
+instability,flicker_warn_sec,0.3,초,03-7,
+instability,flicker_off_sec,1.5,초,03-7,
+instability,shift_wait_max_sec,60,초,03-7 X3,
+final_chase,intro_sec,2.0,초,03-7,
+final_chase,spawn_behind,20,m,03-7,
+final_chase,route_length,90,m,04 4-2,
+final_chase,route_doors,1,개,04 4-2,

@@ -1,0 +1,9 @@
+﻿EventID,Type,Amount,PerSecond,IgnoreFloor,OncePerSource,ResetStall
+GAIN_NOTE,Gain,15,false,false,true,true
+GAIN_KEY,Gain,10,false,false,true,true
+GAIN_DOOR,Gain,10,false,false,true,true
+DRAIN_IDLE,Drain,0.1,true,false,false,false
+DRAIN_HIDE,Drain,0.4,true,false,false,false
+DRAIN_EYES_ENTRY,Drain,3,false,false,false,false
+DRAIN_EYES,Drain,2.0,true,false,false,false
+HIT_MONSTER,Drain,35,false,true,false,false

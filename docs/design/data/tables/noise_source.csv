@@ -1,0 +1,10 @@
+﻿NoiseID,Radius,Trigger,Cooldown
+SND_EYES_MOVE,1,PerStep,0
+SND_CROUCH,2,PerStep,0
+SND_WALK,4,PerStep,0
+SND_RUN,12,PerStep,0
+SND_DOOR,8,Once,1.0
+SND_LOCKED,6,Once,1.0
+SND_CABINET,5,Once,0
+SND_UNDERBED,2,Once,0
+SND_PICKUP,2,Once,0

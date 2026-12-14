@@ -1,0 +1,5 @@
+﻿MoveID,Speed,NoiseID,StepsPerSec,UsesStamina,CanInteract
+MOVE_EYES,0.8,SND_EYES_MOVE,1.0,false,false
+MOVE_CROUCH,1.2,SND_CROUCH,1.5,false,true
+MOVE_WALK,2.5,SND_WALK,2.0,false,true
+MOVE_RUN,5.5,SND_RUN,2.8,true,true

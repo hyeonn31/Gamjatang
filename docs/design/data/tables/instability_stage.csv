@@ -1,0 +1,5 @@
+﻿StageID,KeysRequired,NoiseRangeMul,ShiftZonesOnEnter,Flicker,BatteryDrainMul,StaminaRegenMul,SignalFx
+INST_0,0,1.00,0,false,1.0,1.0,
+INST_1,1,1.25,0,false,1.0,1.0,FX_Echo
+INST_2,2,1.25,1,true,1.0,1.0,FX_WallRumble
+INST_3,3,1.25,0,true,1.5,0.7,FX_RedLight

@@ -1,0 +1,4 @@
+﻿BandID,Min,Max,EyesCostMul,DetectRangeMul,PostFX
+CONSUMED,1,29,1.00,1.25,PFX_Consumed
+HAZY,30,69,1.00,1.00,PFX_Hazy
+CLEAR,70,100,0.75,1.00,PFX_Clear

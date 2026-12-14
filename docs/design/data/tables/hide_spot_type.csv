@@ -1,0 +1,3 @@
+﻿HideTypeID,EnterSec,ExitSec,NoiseID,ViewYaw,Prototype
+HIDE_CABINET,0.8,0.6,SND_CABINET,30,true
+HIDE_UNDERBED,1.2,1.0,SND_UNDERBED,60,false
